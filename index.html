@@ -393,6 +393,7 @@ h2 em{font-style:italic;color:var(--blue2);font-weight:400}
 .pack-price-sub{font-size:.72rem;color:var(--ch);font-weight:300;line-height:1.4}
 .pack-card.feat .pack-price-sub{color:rgba(255,255,255,.55)}
 .packs-note{max-width:640px;margin:3rem auto 0;text-align:center;font-size:.86rem;color:var(--ch);line-height:1.7;font-weight:300}
+.packs-footnote{display:inline-block;margin-top:.5rem;font-size:.76rem;opacity:.8}
 .packs-note-link{display:inline-block;margin-top:.6rem;color:var(--blue);font-weight:500;letter-spacing:.01em;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
 .packs-note-link:hover{color:var(--blue2);border-color:var(--blue2)}
 @media(max-width:1024px){.packs-grid{grid-template-columns:repeat(2,1fr)}}
@@ -1080,7 +1081,7 @@ footer{background:var(--navy);padding:3rem 4rem;display:flex;justify-content:spa
     <div class="eyebrow" data-t="packs-eyebrow">Nos accompagnements</div>
     <h2 data-t="packs-h2">Une offre claire <em>pour chaque étape de votre activité</em></h2>
     <p class="lead" style="margin:0 auto" data-t="packs-lead">Des formules conçues pour s'adapter à votre situation, avec la souplesse d'évoluer à mesure que vos besoins changent.</p>
-    <p class="packs-duration fi" data-t="packs-duration">🔄 Mission ponctuelle ou récurrente, à partir d'une demi-journée par semaine</p>
+    <p class="packs-duration fi" data-t="packs-duration">Sans engagement de durée : vous arrêtez quand vous le souhaitez*</p>
   </div>
   <div class="packs-grid fi">
 
@@ -1159,6 +1160,7 @@ footer{background:var(--navy);padding:3rem 4rem;display:flex;justify-content:spa
   </div>
   <p class="packs-note fi">
     <span data-t="packs-note">Tarifs par société, hors taxes, selon le volume mensuel de factures. Au-delà des volumes indiqués, le tarif s'adapte : parlons-en. La grille détaillée vous est envoyée sur simple demande.</span><br>
+    <span class="packs-footnote" data-t="packs-footnote">* Préavis d'un mois, comme indiqué dans le contrat.</span><br>
     <a href="mailto:info@va-everywhere.com?subject=Demande%20de%20grille%20tarifaire&body=Bonjour%2C%0A%0AJe%20souhaite%20recevoir%20la%20grille%20tarifaire%20d%C3%A9taill%C3%A9e%20de%20VA%20Everywhere.%0A%0AMon%20activit%C3%A9%20%3A%0ANombre%20approximatif%20de%20factures%20de%20vente%20par%20mois%20%3A%0ANombre%20approximatif%20de%20d%C3%A9penses%20par%20mois%20%3A%0A%0AMerci%2C%0A" class="packs-note-link" data-mailto="packs" data-t="packs-note-cta">Recevoir la grille détaillée →</a>
   </p>
 </section>
@@ -1356,7 +1358,7 @@ const translations = {
     "srv5-title": "Administration & organisation", "srv5-text": "Gestion de boîte mail, tri et archivage, coordination des tâches, suivi des priorités, gestion documentaire. Votre quotidien administratif, sous contrôle.",
     "srv6-title": "Automatisation & IA", "srv6-text": "Audit de vos outils, mise en place d'automatisations sur mesure, utilisation de l'IA de façon sécurisée et anonymisée. On connecte vos applications pour que tout tourne sans friction.",
     "srv-ai-note": "Les outils s'automatisent. Le jugement, lui, ne s'automatise pas. Un rapprochement bancaire, une relance bien calibrée, une anomalie détectée à temps : ça demande toujours un oeil humain, expert et attentif.",
-    "packs-duration": "🔄 Mission ponctuelle ou récurrente, à partir d'une demi-journée par semaine",
+    "packs-duration": "Sans engagement de durée : vous arrêtez quand vous le souhaitez*",
     // OUTILS
     "outils-eyebrow": "Nos outils",
     "outils-h2": "Des outils que <em>vos équipes utilisent déjà</em>",
@@ -1446,6 +1448,7 @@ const translations = {
     "pack4-price": "Sur devis",
     "packs-note": "Tarifs par société, hors taxes, selon le volume mensuel de factures. Au-delà des volumes indiqués, le tarif s'adapte : parlons-en. La grille détaillée vous est envoyée sur simple demande.",
     "packs-note-cta": "Recevoir la grille détaillée →",
+    "packs-footnote": "* Préavis d'un mois, comme indiqué dans le contrat.",
     "packs-mail-subject": "Demande de grille tarifaire",
     "packs-mail-body": "Bonjour,\n\nJe souhaite recevoir la grille tarifaire détaillée de VA Everywhere.\n\nMon activité :\nNombre approximatif de factures de vente par mois :\nNombre approximatif de dépenses par mois :\n\nMerci,\n",
     "tool-cat1": "Comptabilité & finance",
@@ -1544,7 +1547,7 @@ const translations = {
     "foot-sub1": "Virtual Assistant Agency specialised in administrative and financial management",
     "foot-sub2": "Administrative & financial management",
     "srv-ai-note": "Tools automate. Judgement doesn't. A bank reconciliation, a well-timed follow-up, an anomaly spotted in time: it always takes an expert human eye.",
-    "packs-duration": "🔄 One-off or recurring mission, from half a day per week",
+    "packs-duration": "No minimum term: you can stop whenever you wish*",
     "fl-cta": "Join the agency →",
     "tag-emeline-1": "15+ years",
     "tag-emeline-2": "Apple",
@@ -1575,6 +1578,7 @@ const translations = {
     "pack4-price": "On quote",
     "packs-note": "Prices per company, excluding VAT, depending on your monthly number of invoices. Above the volumes shown, pricing is adjusted: let's talk. The detailed price list is available on request.",
     "packs-note-cta": "Get the detailed price list →",
+    "packs-footnote": "* One month's notice, as stated in the contract.",
     "packs-mail-subject": "Request for detailed price list",
     "packs-mail-body": "Hello,\n\nI would like to receive the detailed price list from VA Everywhere.\n\nMy business:\nApproximate number of sales invoices per month:\nApproximate number of expenses per month:\n\nThank you,\n",
     "tool-cat1": "Accounting & finance",
@@ -1673,7 +1677,7 @@ const translations = {
     "foot-sub1": "Agencia de asistentes virtuales especializados en gestión administrativa y financiera",
     "foot-sub2": "Gestión administrativa y financiera",
     "srv-ai-note": "Las herramientas se automatizan. El criterio, no. Una conciliación bancaria, un recordatorio bien calibrado, una anomalía detectada a tiempo: siempre hace falta un ojo humano, experto y atento.",
-    "packs-duration": "🔄 Misión puntual o recurrente, a partir de medio día por semana",
+    "packs-duration": "Sin compromiso de permanencia: puedes parar cuando quieras*",
     "fl-cta": "Unirse a la agencia →",
     "tag-emeline-1": "15+ años",
     "tag-emeline-2": "Apple",
@@ -1704,6 +1708,7 @@ const translations = {
     "pack4-price": "Bajo presupuesto",
     "packs-note": "Tarifas por sociedad, sin IVA, según el volumen mensual de facturas. Si superas los volúmenes indicados, la tarifa se adapta: hablemos. Te enviamos la tarifa detallada si la solicitas.",
     "packs-note-cta": "Recibir la tarifa detallada →",
+    "packs-footnote": "* Preaviso de un mes, según se indica en el contrato.",
     "packs-mail-subject": "Solicitud de tarifa detallada",
     "packs-mail-body": "Hola,\n\nQuiero recibir la tarifa detallada de VA Everywhere.\n\nMi actividad:\nNúmero aproximado de facturas de venta al mes:\nNúmero aproximado de gastos al mes:\n\nGracias,\n",
     "tool-cat1": "Contabilidad y finanzas",
@@ -1783,7 +1788,7 @@ const translations = {
     "srv6-title": "Automazione & IA",
     "srv6-text": "Audit degli strumenti, implementazione di automazioni su misura, utilizzo dell'IA in modo sicuro e anonimizzato. Colleghiamo le vostre applicazioni affinché tutto funzioni senza attriti.",
     "srv-ai-note": "Gli strumenti si automatizzano. Il giudizio, no. Una riconciliazione bancaria, un sollecito ben calibrato, un'anomalia rilevata in tempo: richiede sempre un occhio umano esperto e attento.",
-    "packs-duration": "🔄 Missione occasionale o ricorrente, a partire da mezza giornata a settimana",
+    "packs-duration": "Nessun vincolo di durata: potete interrompere quando volete*",
     "outils-eyebrow": "I nostri strumenti",
     "outils-h2": "Strumenti che <em>i vostri team già utilizzano</em>",
     "outils-lead": "Questi strumenti fanno parte del nostro quotidiano. E se ne utilizzate altri, ci adattiamo. La nostra priorità è integrarci nella vostra organizzazione, non il contrario.",
@@ -1833,6 +1838,7 @@ const translations = {
     "pack4-price": "Su preventivo",
     "packs-note": "Tariffe per società, IVA esclusa, in base al volume mensile di fatture. Oltre i volumi indicati, la tariffa si adatta: parliamone. Il listino dettagliato vi viene inviato su semplice richiesta.",
     "packs-note-cta": "Ricevere il listino dettagliato →",
+    "packs-footnote": "* Preavviso di un mese, come indicato nel contratto.",
     "packs-mail-subject": "Richiesta del listino dettagliato",
     "packs-mail-body": "Buongiorno,\n\nDesidero ricevere il listino dettagliato di VA Everywhere.\n\nLa mia attività:\nNumero approssimativo di fatture di vendita al mese:\nNumero approssimativo di spese al mese:\n\nGrazie,\n",
     "pack4-li1": "Chiusura annuale: fatture da emettere e risconti passivi",
@@ -1887,7 +1893,7 @@ const translations = {
     "foot-li": "Segui VA Everywhere su LinkedIn",
     "foot-sub1": "Agenzia di assistenti virtuali specializzati in gestione amministrativa e finanziaria",
     "foot-sub2": "Admin & Finance · VA Everywhere",
-    "packs-duration": "🔄 Missione occasionale o ricorrente, a partire da mezza giornata a settimana",
+    "packs-duration": "Nessun vincolo di durata: potete interrompere quando volete*",
     "fl-cta": "Unirsi all'agenzia →",
     "tag-emeline-1": "15+ anni",
     "tag-emeline-2": "Apple",
