@@ -568,6 +568,7 @@ footer{background:var(--navy);padding:3rem 4rem;display:flex;justify-content:spa
 
 /* ── SERVICES 6 cartes ── */
 .srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--border);border:1px solid var(--border);border-radius:6px;overflow:hidden}
+.srv-tools-note{max-width:640px;margin:2.5rem auto 1.5rem;text-align:center;font-size:.92rem;color:var(--ch);line-height:1.7;font-weight:300}
 .srv-ai-note{
   display:flex;align-items:flex-start;gap:1.2rem;
   margin-top:2rem;padding:1.5rem 2rem;
@@ -962,6 +963,8 @@ footer{background:var(--navy);padding:3rem 4rem;display:flex;justify-content:spa
     </div>
   </div>
 
+  <p class="srv-tools-note fi" data-t="srv-tools-note">Nous travaillons avec les outils que vous utilisez déjà. Ce choix se fait ensemble, lors de notre premier échange.</p>
+
   <div class="srv-ai-note fi">
     <div class="srv-ai-icon">🧠</div>
     <p data-t="srv-ai-note">Les outils s'automatisent. Le jugement, lui, ne s'automatise pas. Un rapprochement bancaire, une relance bien calibrée, une anomalie détectée à temps : ça demande toujours un oeil humain, expert et attentif.</p>
@@ -969,73 +972,6 @@ footer{background:var(--navy);padding:3rem 4rem;display:flex;justify-content:spa
 </section>
 
 <!-- TÉMOIGNAGES -->
-
-<!-- OUTILS -->
-<section id="outils">
-  <div class="outils-header fi">
-    <div class="eyebrow" data-t="outils-eyebrow">Nos outils</div>
-    <h2 data-t="outils-h2">Des outils que <em>vos équipes utilisent déjà</em></h2>
-    <p class="lead" data-t="outils-lead">Ces outils font partie de notre quotidien. Et si vous en utilisez d'autres, nous nous y adaptons. Notre priorité est de nous intégrer à votre organisation, pas l'inverse.</p>
-  </div>
-  <div class="outils-grid fi">
-    <div class="outil-card">
-      <div class="outil-icon">
-        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#EEF4FF"/><path d="M14 24L20 30L34 16" stroke="#557FA1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
-      <div class="outil-name">Pennylane</div>
-      <div class="outil-cat" data-t="tool-cat1">Comptabilité & finance</div>
-    </div>
-    <div class="outil-card">
-      <div class="outil-icon">
-        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#EEF4FF"/><rect x="12" y="14" width="24" height="4" rx="2" fill="#557FA1"/><rect x="12" y="22" width="18" height="4" rx="2" fill="#557FA1" opacity=".6"/><rect x="12" y="30" width="20" height="4" rx="2" fill="#557FA1" opacity=".35"/></svg>
-      </div>
-      <div class="outil-name">Excel & Google Sheets</div>
-      <div class="outil-cat" data-t="tool-cat2">Tableaux de bord & reporting</div>
-    </div>
-    <div class="outil-card">
-      <div class="outil-icon">
-        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#EEF4FF"/><circle cx="24" cy="20" r="6" stroke="#557FA1" stroke-width="2.5"/><path d="M14 36c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="#557FA1" stroke-width="2.5" stroke-linecap="round"/></svg>
-      </div>
-      <div class="outil-name" data-t="tool-name3">MEG</div>
-      <div class="outil-cat" data-t="tool-cat3">Mon Expert en Gestion</div>
-    </div>
-    <div class="outil-card">
-      <div class="outil-icon">
-        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#EEF4FF"/><path d="M16 32V22a2 2 0 012-2h4l2-4h4l2 4h4a2 2 0 012 2v10a2 2 0 01-2 2H18a2 2 0 01-2-2z" stroke="#557FA1" stroke-width="2.5"/><circle cx="24" cy="26" r="2.5" stroke="#557FA1" stroke-width="2"/></svg>
-      </div>
-      <div class="outil-name">Dext</div>
-      <div class="outil-cat" data-t="tool-cat4">Capture & traitement de documents</div>
-    </div>
-    <div class="outil-card">
-      <div class="outil-icon">
-        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#EEF4FF"/><circle cx="24" cy="16" r="4" stroke="#557FA1" stroke-width="2.5"/><circle cx="14" cy="32" r="4" stroke="#557FA1" stroke-width="2.5"/><circle cx="34" cy="32" r="4" stroke="#557FA1" stroke-width="2.5"/><path d="M20 19l-4 9M28 19l4 9M18 32h12" stroke="#557FA1" stroke-width="2" stroke-linecap="round"/></svg>
-      </div>
-      <div class="outil-name">Asana</div>
-      <div class="outil-cat" data-t="tool-cat5">Gestion de projet & suivi de tâches</div>
-    </div>
-    <div class="outil-card">
-      <div class="outil-icon">
-        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#EEF4FF"/><path d="M24 14c-5.523 0-10 4.477-10 10s4.477 10 10 10 10-4.477 10-10" stroke="#557FA1" stroke-width="2.5" stroke-linecap="round"/><path d="M30 14l4 4-4 4" stroke="#557FA1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
-      <div class="outil-name">Claude Cowork</div>
-      <div class="outil-cat" data-t="tool-cat6">Automatisation & IA</div>
-    </div>
-    <div class="outil-card">
-      <div class="outil-icon">
-        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#EEF4FF"/><path d="M16 20h16M16 28h10" stroke="#557FA1" stroke-width="2.5" stroke-linecap="round"/><rect x="12" y="14" width="24" height="20" rx="3" stroke="#557FA1" stroke-width="2.5"/></svg>
-      </div>
-      <div class="outil-name">Slack</div>
-      <div class="outil-cat" data-t="tool-cat7">Communication & coordination</div>
-    </div>
-    <div class="outil-card">
-      <div class="outil-icon">
-        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="10" fill="#EEF4FF"/><path d="M14 24h6l3-8 4 16 3-8h4" stroke="#557FA1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
-      <div class="outil-name">Zapier / Make</div>
-      <div class="outil-cat" data-t="tool-cat8">Automatisation & workflows</div>
-    </div>
-  </div>
-</section>
 
 <section id="temoignages">
   <div class="eyebrow fi" data-t="temo-eyebrow">Ce qu'ils en disent</div>
@@ -1360,11 +1296,9 @@ const translations = {
     "srv5-title": "Administration & organisation", "srv5-text": "Gestion de boîte mail, tri et archivage, coordination des tâches, suivi des priorités, gestion documentaire. Votre quotidien administratif, sous contrôle.",
     "srv6-title": "Automatisation & IA", "srv6-text": "Audit de vos outils, mise en place d'automatisations sur mesure, utilisation de l'IA de façon sécurisée et anonymisée. On connecte vos applications pour que tout tourne sans friction.",
     "srv-ai-note": "Les outils s'automatisent. Le jugement, lui, ne s'automatise pas. Un rapprochement bancaire, une relance bien calibrée, une anomalie détectée à temps : ça demande toujours un oeil humain, expert et attentif.",
+    "srv-tools-note": "Nous travaillons avec les outils que vous utilisez déjà. Ce choix se fait ensemble, lors de notre premier échange.",
     "packs-duration": "Sans engagement de durée : vous arrêtez quand vous le souhaitez*",
     // OUTILS
-    "outils-eyebrow": "Nos outils",
-    "outils-h2": "Des outils que <em>vos équipes utilisent déjà</em>",
-    "outils-lead": "Ces outils font partie de notre quotidien. Et si vous en utilisez d'autres, nous nous y adaptons. Notre priorité est de nous intégrer à votre organisation, pas l'inverse.",
     // TÉMOIGNAGES
     "temo-eyebrow": "Ce qu'ils en disent",
     "temo-h2": "Ils ont retrouvé <em>de la sérénité</em>",
@@ -1453,15 +1387,6 @@ const translations = {
     "packs-footnote": "* Préavis d'un mois, comme indiqué dans le contrat.",
     "packs-mail-subject": "Demande de grille tarifaire",
     "packs-mail-body": "Bonjour,\n\nJe souhaite recevoir la grille tarifaire détaillée de VA Everywhere.\n\nMon activité :\nNombre approximatif de factures de vente par mois :\nNombre approximatif de dépenses par mois :\n\nMerci,\n",
-    "tool-cat1": "Comptabilité & finance",
-    "tool-cat2": "Tableaux de bord & reporting",
-    "tool-name3": "MEG",
-    "tool-cat3": "Mon Expert en Gestion",
-    "tool-cat4": "Capture & traitement de documents",
-    "tool-cat5": "Gestion de projet & suivi de tâches",
-    "tool-cat6": "Automatisation & IA",
-    "tool-cat7": "Communication & coordination",
-    "tool-cat8": "Automatisation & workflows",
     "role-emeline": "Fondatrice",
     "role-marine": "Co-fondatrice & Experte financière",
     "hero-lead": "Confier sa gestion administrative et financière, c'est récupérer du temps sur ce qui compte, retrouver de la visibilité sur son activité et avancer sans avoir la tête dans les dossiers.",
@@ -1499,8 +1424,6 @@ const translations = {
     "srv4-title": "Steering & reporting", "srv4-text": "Custom KPI dashboards, real-time cash flow monitoring, concise monthly reporting. You decide based on reliable data, not gut feelings.",
     "srv5-title": "Administration & organization", "srv5-text": "Inbox management, sorting and filing, task coordination, priority tracking, document management. Your administrative day-to-day, under control.",
     "srv6-title": "Automation & AI", "srv6-text": "Audit of your tools, custom-built automations, secure and anonymized use of AI. We connect your applications so everything runs without friction.",
-    "outils-eyebrow": "Our tools", "outils-h2": "Tools your <em>teams already use</em>",
-    "outils-lead": "These tools are part of our daily work. And if you use others, we adapt. Our priority is to fit into your organisation, not the other way around.",
     "temo-eyebrow": "What they say", "temo-h2": "They found <em>peace of mind</em>",
     "temo1-quote": "«I have been working with Emeline for 3 years. Her professionalism and commitment make her an invaluable asset. Everything is precise, anticipated, written and perfectly executed. Working with Emeline is a guarantee of peace of mind. Her work is exceptional.»",
     "temo1-name": "Paul Fontaine", "temo1-role": "Director, Copilot Bordeaux & Copilot One — Bordeaux",
@@ -1549,6 +1472,7 @@ const translations = {
     "foot-sub1": "Virtual Assistant Agency specialised in administrative and financial management",
     "foot-sub2": "Administrative & financial management",
     "srv-ai-note": "Tools automate. Judgement doesn't. A bank reconciliation, a well-timed follow-up, an anomaly spotted in time: it always takes an expert human eye.",
+    "srv-tools-note": "We work with the tools you already use. We choose together, during our first conversation.",
     "packs-duration": "No minimum term: you can stop whenever you wish*",
     "fl-cta": "Join the agency →",
     "tag-emeline-1": "15+ years",
@@ -1583,15 +1507,6 @@ const translations = {
     "packs-footnote": "* One month's notice, as stated in the contract.",
     "packs-mail-subject": "Request for detailed price list",
     "packs-mail-body": "Hello,\n\nI would like to receive the detailed price list from VA Everywhere.\n\nMy business:\nApproximate number of sales invoices per month:\nApproximate number of expenses per month:\n\nThank you,\n",
-    "tool-cat1": "Accounting & finance",
-    "tool-cat2": "Dashboards & reporting",
-    "tool-name3": "MEG",
-    "tool-cat3": "Expert management tool",
-    "tool-cat4": "Document capture & processing",
-    "tool-cat5": "Project management & task tracking",
-    "tool-cat6": "Automation & AI",
-    "tool-cat7": "Communication & coordination",
-    "tool-cat8": "Automation & workflows",
     "role-emeline": "Founder",
     "role-marine": "Co-founder & Financial Expert",
     "hero-lead": "Handing over your administrative and financial management means reclaiming time for what matters, regaining visibility over your business and moving forward without being buried in paperwork.",
@@ -1629,8 +1544,6 @@ const translations = {
     "srv4-title": "Control y reporting", "srv4-text": "Cuadros de mando KPI personalizados, seguimiento de tesorería en tiempo real, informe mensual sintético. Decides con datos fiables, no con intuiciones.",
     "srv5-title": "Administración & organización", "srv5-text": "Gestión de bandeja de entrada, clasificación y archivo, coordinación de tareas, seguimiento de prioridades, gestión documental. Tu día a día administrativo, bajo control.",
     "srv6-title": "Automatización & IA", "srv6-text": "Auditoría de tus herramientas, implementación de automatizaciones a medida, uso seguro y anonimizado de la IA. Conectamos tus aplicaciones para que todo funcione sin fricciones.",
-    "outils-eyebrow": "Nuestras herramientas", "outils-h2": "Herramientas que <em>tus equipos ya utilizan</em>",
-    "outils-lead": "Estas herramientas forman parte de nuestro día a día. Y si utilizas otras, nos adaptamos. Nuestra prioridad es integrarnos en tu organización, no al revés.",
     "temo-eyebrow": "Lo que dicen", "temo-h2": "Han recuperado <em>la tranquilidad</em>",
     "temo1-quote": "«Llevo 3 años trabajando con Emeline. Su profesionalidad y compromiso la convierten en un activo muy valioso. Todo está perfectamente medido, anticipado, redactado y ejecutado. Trabajar con Emeline es sinónimo de tranquilidad. Su trabajo es excepcional.»",
     "temo1-name": "Paul Fontaine", "temo1-role": "Director, Copilot Bordeaux & Copilot One — Burdeos",
@@ -1679,6 +1592,7 @@ const translations = {
     "foot-sub1": "Agencia de asistentes virtuales especializados en gestión administrativa y financiera",
     "foot-sub2": "Gestión administrativa y financiera",
     "srv-ai-note": "Las herramientas se automatizan. El criterio, no. Una conciliación bancaria, un recordatorio bien calibrado, una anomalía detectada a tiempo: siempre hace falta un ojo humano, experto y atento.",
+    "srv-tools-note": "Trabajamos con las herramientas que ya utilizas. Lo decidimos juntos en nuestra primera conversación.",
     "packs-duration": "Sin compromiso de permanencia: puedes parar cuando quieras*",
     "fl-cta": "Unirse a la agencia →",
     "tag-emeline-1": "15+ años",
@@ -1713,15 +1627,6 @@ const translations = {
     "packs-footnote": "* Preaviso de un mes, según se indica en el contrato.",
     "packs-mail-subject": "Solicitud de tarifa detallada",
     "packs-mail-body": "Hola,\n\nQuiero recibir la tarifa detallada de VA Everywhere.\n\nMi actividad:\nNúmero aproximado de facturas de venta al mes:\nNúmero aproximado de gastos al mes:\n\nGracias,\n",
-    "tool-cat1": "Contabilidad y finanzas",
-    "tool-cat2": "Cuadros de mando y reporting",
-    "tool-name3": "Holded",
-    "tool-cat3": "Herramienta de gestión experta",
-    "tool-cat4": "Captura y tratamiento de documentos",
-    "tool-cat5": "Gestión de proyectos y tareas",
-    "tool-cat6": "Automatización e IA",
-    "tool-cat7": "Comunicación y coordinación",
-    "tool-cat8": "Automatización y flujos de trabajo",
     "role-emeline": "Fundadora",
     "role-marine": "Cofundadora y Experta financiera",
     "hero-lead": "Externalizar la gestión administrativa y financiera significa recuperar tiempo para lo que importa, ganar visibilidad sobre tu actividad y avanzar sin tener la cabeza en los papeles.",
@@ -1790,10 +1695,8 @@ const translations = {
     "srv6-title": "Automazione & IA",
     "srv6-text": "Audit degli strumenti, implementazione di automazioni su misura, utilizzo dell'IA in modo sicuro e anonimizzato. Colleghiamo le vostre applicazioni affinché tutto funzioni senza attriti.",
     "srv-ai-note": "Gli strumenti si automatizzano. Il giudizio, no. Una riconciliazione bancaria, un sollecito ben calibrato, un'anomalia rilevata in tempo: richiede sempre un occhio umano esperto e attento.",
+    "srv-tools-note": "Lavoriamo con gli strumenti che già utilizzate. La scelta si fa insieme, durante il nostro primo incontro.",
     "packs-duration": "Nessun vincolo di durata: potete interrompere quando volete*",
-    "outils-eyebrow": "I nostri strumenti",
-    "outils-h2": "Strumenti che <em>i vostri team già utilizzano</em>",
-    "outils-lead": "Questi strumenti fanno parte del nostro quotidiano. E se ne utilizzate altri, ci adattiamo. La nostra priorità è integrarci nella vostra organizzazione, non il contrario.",
     "temo-eyebrow": "Cosa dicono",
     "temo-h2": "Hanno ritrovato <em>la serenità</em>",
     "temo1-quote": "«Lavoro con Emeline da 3 anni. La sua professionalità e il suo impegno la rendono una risorsa preziosa. Tutto è millimetrico, anticipato, redatto e perfettamente eseguito. Lavorare con Emeline è una garanzia di serenità. Il suo lavoro è eccezionale.»",
@@ -1905,15 +1808,6 @@ const translations = {
     "tag-marine-2": "Contabilità",
     "tag-marine-3": "Studio",
     "tag-marine-4": "KPI & reporting",
-    "tool-cat1": "Contabilità & finanza",
-    "tool-cat2": "Dashboard & reporting",
-    "tool-name3": "MEG",
-    "tool-cat3": "Strumento di gestione esperto",
-    "tool-cat4": "Acquisizione & trattamento documenti",
-    "tool-cat5": "Gestione progetti & attività",
-    "tool-cat6": "Automazione & IA",
-    "tool-cat7": "Comunicazione & coordinamento",
-    "tool-cat8": "Automazione & workflow",
   }
 };
 
